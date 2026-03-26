@@ -2,7 +2,7 @@
 
 spring:
   application:
-    name: civic-complaint-system
+    name: 
   datasource:
     url: jdbc:postgresql://localhost:5432/civic_complaints
     username: ${DB_USERNAME:postgres}
